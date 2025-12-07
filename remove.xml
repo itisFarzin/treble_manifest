@@ -10,13 +10,11 @@
   <remove-project name="device/linaro/dragonboard-kernel" />
   <remove-project name="device/linaro/hikey" />
   <remove-project name="device/linaro/hikey-kernel" />
-  <remove-project name="platform/hardware/invensense" />
   <remove-project name="platform/hardware/nxp/keymint" />
   <remove-project name="platform/hardware/nxp/nfc" />
   <remove-project name="platform/hardware/nxp/secure_element" />
   <remove-project name="platform/hardware/nxp/uwb" />
   <remove-project name="platform/hardware/nxp/weaver" />
-  <remove-project name="platform/hardware/qcom/wlan" />
   <remove-project name="platform/hardware/samsung/nfc" />
   <remove-project name="platform/hardware/st/secure_element" />
   <remove-project name="platform/hardware/st/secure_element2" />
@@ -25,4 +23,5 @@
   <remove-project name="platform/prebuilts/bazel/darwin-x86_64" />
   <remove-project name="platform/prebuilts/clang/host/darwin-x86" />
   <remove-project name="platform/prebuilts/go/darwin-x86" />
+  <remove-project name="vendor_voltage-priv_keys" />
 </manifest>
